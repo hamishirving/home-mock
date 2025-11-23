@@ -1,0 +1,45 @@
+# Window Visualiser MVP - Cursor Rules
+
+## Project Context
+Building an ultra-lean window visualization demo. Upload house photo, select window style, AI generates result.
+
+## Tech Stack
+- Next.js 16 (App Router)
+- TypeScript
+- Tailwind CSS
+- Supabase (storage only, no database)
+- Fal.ai (image generation)
+- Shadcn
+
+## Available Resources
+- Fal.ai MCP available for documentation lookup
+- Supabase MCP available for documentation
+
+## Coding Guidelines
+- Keep it brutally simple - this is a 1-2 day MVP
+- No authentication, no database, no user accounts
+- Use useState for state management (no Redux/Zustand)
+- Hardcode everything that can be hardcoded (two window styles only)
+- Desktop-first UI
+- Inline Tailwind classes, no separate CSS modules
+
+## Key Constraints
+- Only two window styles (hardcoded prompts)
+- Single page application
+- No masking/selection tools
+- No lead capture or payment
+- Demo quality, not production
+
+## File Structure
+- `/app/page.tsx` - Main upload and generation UI
+- `/app/api/generate/route.ts` - API route for Fal.ai calls
+- Keep components inline unless they get unwieldy
+
+## Environment Variables
+- `NEXT_PUBLIC_SUPABASE_URL`
+- `NEXT_PUBLIC_SUPABASE_ANON_KEY`
+- `FAL_KEY` (server-side only)
+
+## Implementation Approach
+Follow the step-by-step plan in `/docs/implementation-plan.md`
+
