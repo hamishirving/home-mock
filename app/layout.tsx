@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Window Visualiser",
-  description: "Visualize different window styles on your house",
+  description: "Visualise different window styles on your house",
 };
 
 export default function RootLayout({

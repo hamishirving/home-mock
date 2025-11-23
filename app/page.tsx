@@ -319,7 +319,7 @@ export default function Home() {
                     <div className="flex items-center justify-center p-8 border border-border rounded-lg">
                       <div className="text-center">
                         <div className="text-muted-foreground mb-2">
-                          Generating your window visualization...
+                          Generating your window visualisation...
                         </div>
                         <div className="text-sm text-muted-foreground">
                           This may take a few moments
